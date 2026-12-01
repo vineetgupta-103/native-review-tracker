@@ -1,5 +1,5 @@
 {
-  "scraped": "2026-11-30",
+  "scraped": "2026-12-01",
   "customers_say": "Customers find the water purifier to be the best in the market, with an awesome installation process and premium appearance. The water tastes good, and they appreciate the ability to control TDS levels. However, the reliability and water quality receive mixed feedback - while some say it works well and provides clean drinking water, others report it stops working properly and mention visible plastic particles in the water. The value for money is also mixed, with some finding it worth the price while others regret their purchase.",
   "aspects": [
     {
@@ -37,6 +37,14 @@
   ],
   "reviews": [
     {
+      "author": "Sunil Charde",
+      "rating": 5.0,
+      "title": "Mode selection",
+      "date": "2026-11-28",
+      "date_label": "28 November 2026",
+      "body": "It's a really good water purifier. What I like most is its TDS display and mode selection feature. We can use RO mode whenever required, or choose Adaptive mode to save a significant amount of water and also extend the life of the RO unit. It's a smart and practical feature!"
+    },
+    {
       "author": "srividya ramesh",
       "rating": 5.0,
       "title": "Wonderful product",
@@ -67,14 +75,6 @@
       "date": "2026-11-20",
       "date_label": "20 November 2026",
       "body": "Nice product. Works as specified. Installation experience is awesome."
-    },
-    {
-      "author": "Viswalinga Surya",
-      "rating": 5.0,
-      "title": "So far good!",
-      "date": "2026-11-14",
-      "date_label": "14 November 2026",
-      "body": "Initial impressions: I have been using a local RO since 2008 and this is the 1st time moved to a branded RO. The first impression of installation and response to complaints are good. The machine initially shown red warning just after installation and the installation person told, \"This may be because the machine is new and all the filters need to get soaked in the water. If the red light is on and water is not filling even on the next day, they will install a booster.\". However, after some 1 hour the water starts fill normally. The design of the tap is not that convenient. One cannot know the "
     }
   ]
 }
