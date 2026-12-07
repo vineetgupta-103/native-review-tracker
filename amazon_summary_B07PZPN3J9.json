@@ -1,41 +1,16 @@
 {
   "scraped": "2026-12-07",
-  "customers_say": "Customers find the water purifier to be of good quality, with positive feedback about its installation, taste, and water quality, with one customer noting it completely changes water hardness and taste. The reliability and durability receive mixed reviews - while some say it works well, others report it stops working after 4 months and won't last more than a year. The value for money and water wastage aspects also draw mixed reactions, with some finding it worth the price while others say it's not budget-friendly and the zero-wastage feature is a gimmick.",
-  "aspects": [
-    {
-      "name": "Quality",
-      "count": "336"
-    },
-    {
-      "name": "Installation",
-      "count": "51"
-    },
-    {
-      "name": "Water taste",
-      "count": "27"
-    },
-    {
-      "name": "Water quality",
-      "count": "17"
-    },
-    {
-      "name": "Value for money",
-      "count": "90"
-    },
-    {
-      "name": "Reliability",
-      "count": "61"
-    },
-    {
-      "name": "Water wastage",
-      "count": "20"
-    },
-    {
-      "name": "Durability",
-      "count": "23"
-    }
-  ],
+  "customers_say": "",
+  "aspects": [],
   "reviews": [
+    {
+      "author": "",
+      "rating": 1.0,
+      "title": "It's a worst product within 4 months",
+      "date": "2026-12-03",
+      "date_label": "3 December 2026",
+      "body": "Brief content visible, double tap to read full content.Full content visible, double tap to read brief content.It's a worst product within 4 months water purifier is totally damaged but we don't have any free service facility.for every damage we need to pay.i think it's a waste of money .....please don't buy this cheap quality product .....after buying I paid around 5000 rs for repairRead moreRead less"
+    },
     {
       "author": "Shahara",
       "rating": 1.0,
@@ -45,36 +20,28 @@
       "body": "It's a worst product within 4 months water purifier is totally damaged but we don't have any free service facility.for every damage we need to pay.i think it's a waste of money .....please don't buy this cheap quality product .....after buying I paid around 5000 rs for repair"
     },
     {
-      "author": "Aryan Sonkar",
+      "author": "Md.Irfan",
       "rating": 5.0,
-      "title": "It’s good",
-      "date": "2026-11-30",
-      "date_label": "30 November 2026",
-      "body": "I liked this product.."
+      "title": "Quality",
+      "date": "2026-10-29",
+      "date_label": "29 October 2026",
+      "body": "Quality and water taste"
     },
     {
-      "author": "",
-      "rating": 5.0,
-      "title": "Good",
-      "date": "2026-11-24",
-      "date_label": "24 November 2026",
-      "body": "Brief content visible, double tap to read full content.Full content visible, double tap to read brief content.GoodRead moreRead less"
-    },
-    {
-      "author": "Amazon Customer",
+      "author": "KC",
       "rating": 5.0,
       "title": "Good",
-      "date": "2026-11-24",
-      "date_label": "24 November 2026",
-      "body": "Good"
+      "date": "2026-10-27",
+      "date_label": "27 October 2026",
+      "body": "Installation is good too."
     },
     {
-      "author": "Amazon Customer",
-      "rating": 4.0,
-      "title": "The product is excellent but i have purchased 2 year extended warrantee",
-      "date": "2026-11-11",
-      "date_label": "11 November 2026",
-      "body": "The product is excellent. and installation was smooth . working nicely till date. but i have purchased 2 year extended warrantee. i have, not received papers for that policy. I don't know where to find. the box was broken and product was poorly packed."
+      "author": "White Feather",
+      "rating": 5.0,
+      "title": "Excellent Product",
+      "date": "2026-10-19",
+      "date_label": "19 October 2026",
+      "body": "Excellent Product and Installation bu Kent"
     }
   ]
 }
