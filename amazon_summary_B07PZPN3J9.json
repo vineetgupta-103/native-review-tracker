@@ -1,16 +1,37 @@
 {
-  "scraped": "2026-12-07",
-  "customers_say": "",
-  "aspects": [],
-  "reviews": [
+  "scraped": "2026-12-08",
+  "customers_say": "Customers find the water purifier to be of good quality and appreciate its free installation service. The product receives positive feedback for its taste, with one customer noting it completely changes the hardness and taste of water. However, durability is a concern as customers report it won't last more than a year. Moreover, reliability is mixed, with some units working well while others stop functioning after a year. Additionally, opinions on value for money and water wastage are divided, with some customers finding it worth the price and reporting zero wastage, while others consider it overpriced and question the zero-wastage claim.",
+  "aspects": [
     {
-      "author": "",
-      "rating": 1.0,
-      "title": "It's a worst product within 4 months",
-      "date": "2026-12-03",
-      "date_label": "3 December 2026",
-      "body": "Brief content visible, double tap to read full content.Full content visible, double tap to read brief content.It's a worst product within 4 months water purifier is totally damaged but we don't have any free service facility.for every damage we need to pay.i think it's a waste of money .....please don't buy this cheap quality product .....after buying I paid around 5000 rs for repairRead moreRead less"
+      "name": "Quality",
+      "count": "262"
     },
+    {
+      "name": "Installation",
+      "count": "34"
+    },
+    {
+      "name": "Water taste",
+      "count": "24"
+    },
+    {
+      "name": "Value for money",
+      "count": "84"
+    },
+    {
+      "name": "Reliability",
+      "count": "51"
+    },
+    {
+      "name": "Water wastage",
+      "count": "20"
+    },
+    {
+      "name": "Durability",
+      "count": "23"
+    }
+  ],
+  "reviews": [
     {
       "author": "Shahara",
       "rating": 1.0,
@@ -34,6 +55,14 @@
       "date": "2026-10-27",
       "date_label": "27 October 2026",
       "body": "Installation is good too."
+    },
+    {
+      "author": "",
+      "rating": 5.0,
+      "title": "Excellent Product",
+      "date": "2026-10-19",
+      "date_label": "19 October 2026",
+      "body": "Brief content visible, double tap to read full content.Full content visible, double tap to read brief content.Excellent Product and Installation bu KentRead moreRead less"
     },
     {
       "author": "White Feather",
