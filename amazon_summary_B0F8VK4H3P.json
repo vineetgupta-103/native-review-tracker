@@ -1,73 +1,8 @@
 {
-  "scraped": "2026-12-08",
-  "customers_say": "Customers find the door lock to be a premium product with solid build quality and smooth installation process. They appreciate its appearance, features, and ease of use, with one customer highlighting its multiple access options including fingerprint and passcode entry. The functionality receives mixed reviews - while many say it works well, some report issues with the front lock not working and the fingerprint scanner stopping unexpectedly. Value for money opinions are also mixed, with some considering it a good buy while others advise against purchasing it.",
-  "aspects": [
-    {
-      "name": "Quality",
-      "count": "85"
-    },
-    {
-      "name": "Appearance",
-      "count": "26"
-    },
-    {
-      "name": "Installation",
-      "count": "26"
-    },
-    {
-      "name": "Features",
-      "count": "17"
-    },
-    {
-      "name": "Build quality",
-      "count": "15"
-    },
-    {
-      "name": "Ease of use",
-      "count": "15"
-    },
-    {
-      "name": "Functionality",
-      "count": "43"
-    },
-    {
-      "name": "Value for money",
-      "count": "23"
-    }
-  ],
+  "scraped": "2026-12-13",
+  "customers_say": "",
+  "aspects": [],
   "reviews": [
-    {
-      "author": "Rishav Dassani",
-      "rating": 5.0,
-      "title": "Good for it",
-      "date": "2026-11-28",
-      "date_label": "28 November 2026",
-      "body": "Very Good Lock"
-    },
-    {
-      "author": "",
-      "rating": 5.0,
-      "title": "good user friendly and installation was done as expected",
-      "date": "2026-11-26",
-      "date_label": "26 November 2026",
-      "body": "Brief content visible, double tap to read full content.Full content visible, double tap to read brief content.Not app operated, but good user friendly and installation was done as expected.Read moreRead less"
-    },
-    {
-      "author": "Arvind Kumar Singh",
-      "rating": 5.0,
-      "title": "good user friendly and installation was done as expected",
-      "date": "2026-11-26",
-      "date_label": "26 November 2026",
-      "body": "Not app operated, but good user friendly and installation was done as expected."
-    },
-    {
-      "author": "Nishant Sharma",
-      "rating": 4.0,
-      "title": "Smart lock with super features",
-      "date": "2026-11-23",
-      "date_label": "23 November 2026",
-      "body": "My current review is based on the 1 week post installation. The product is really great considering it's features. It looks really great and the app functioning is also smooth. The only hard part was the installation, since the lock internals that go inside the door are bigger than the normal handle locks, hence it would require a much bigger hole in the door to fit. For me this installation did a bit of damage but the qubo team reached out and got it fixed which I really appreciate."
-    },
     {
       "author": "Akash Chaudhari",
       "rating": 5.0,
@@ -75,6 +10,38 @@
       "date": "2026-11-20",
       "date_label": "20 November 2026",
       "body": "The product is as expected. The installation service was great as well."
+    },
+    {
+      "author": "Promojit Koley",
+      "rating": 5.0,
+      "title": "Lock",
+      "date": "2026-10-30",
+      "date_label": "30 October 2026",
+      "body": "Awesome product, easy installation process. People came for installation are very helpful."
+    },
+    {
+      "author": "Surendra Bolla",
+      "rating": 5.0,
+      "title": "Product Installation",
+      "date": "2026-10-23",
+      "date_label": "23 October 2026",
+      "body": "Qubo smart lock and video door bell has been installed by KP Chary, It is so simple to configure and use. He has provided the best service."
+    },
+    {
+      "author": "T SRILAKSHMI",
+      "rating": 5.0,
+      "title": "Product installation done",
+      "date": "2026-10-23",
+      "date_label": "23 October 2026",
+      "body": "Great product with great features KP CHARI done an absolute service and very fast service with very neat demonstration"
+    },
+    {
+      "author": "Vimal gaikwad",
+      "rating": 5.0,
+      "title": "Good buy",
+      "date": "2026-10-11",
+      "date_label": "11 October 2026",
+      "body": "Installation, very good security and value for money"
     }
   ]
 }
